@@ -1,1 +1,128 @@
+:root {
+    /* Background & Container Colors */
+    --clr-neutral-white: #ffffff;       /* Heading Section Background */
+    --clr-neutral-bg: #e5eff5;          /* Body / Page Background */
+    --clr-primary-teal: #2ab2af;         /* Subscription Box Background */
+    --clr-primary-light-teal: #4abebd;   /* Why Us Box Background */
 
+    /* Accent & Text Highlight Colors */
+    --clr-accent-lime: #c0df34;         /* Sign Up Button & Guarantee Text */
+    
+    /* Text Typography Colors */
+    --clr-text-dark: #2ab2af;           /* Main Heading Text */
+    --clr-text-gray: #98a6bd;           /* Access Paragraph Body Text */
+    --clr-text-white-opaque: rgba(255, 255, 255, 0.85); /* List Items Text */
+}
+
+h1{
+    color:var(--clr-text-dark);
+    
+}
+.guarantee{
+    color:var(--clr-accent-lime)
+}
+.access{
+    color: var(--clr-text-gray);
+}
+
+h2,.number,.per-month{
+    color:var(--clr-neutral-white);
+}
+.btn{
+    background-color:var(--clr-accent-lime);
+    color:var(--clr-neutral-white);
+    border-radius:9px;
+    padding:10px 50px;
+    border:none;
+    outline:none;
+   width:80%;
+}
+ 
+
+.grid-component {
+    display:grid;
+    grid-template-columns: 1fr 1fr ;
+    grid-template-rows:auto auto;
+    grid-template-areas: "heading heading " 
+    "subscription reason";
+    border-radius:7px;
+    overflow:hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    max-width:700px;
+    width: 100%;
+}
+.heading{
+    grid-area: heading;
+    background-color:var(--clr-neutral-white);
+    padding:30px;
+}
+
+.subscription{
+    grid-area:subscription;
+    padding:30px;
+    background-color:var(--clr-primary-teal);
+
+}
+.reason{
+    grid-area:reason;
+    padding:40px;
+    line-height:20px;
+    background-color:var(--clr-primary-light-teal);
+    color:var(--clr-neutral-white);
+    
+    
+}
+body{
+    margin:0 ;
+    padding:20px;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background-color:var(--clr-neutral-bg);
+    font-family: 'Inter', sans-serif; 
+    box-sizing:border-box;
+}
+.number{
+    font-size:2rem;
+}
+li{
+    color:var(--clr-text-white-opaque);
+    list-style:none ;
+    text-align:left;
+    line-height: 25px;
+    font-size: 0.88rem;opacity: 0.85;
+    
+}
+.why{
+    padding:0;
+    margin:0;
+}
+.subscription p, .reason p{
+  color: var(--clr-neutral-white);
+}
+@media (max-width:600px){
+    .grid-component{
+        display:grid;
+        grid-template-columns:1fr;
+        grid-template-areas:"heading"
+        "subscription"
+        "reason";
+        white-space:no-wrap;
+    }
+    body{
+        margin:0;
+        padding:30px;
+    }
+}
+.btn:hover{
+    opacity:0.9;
+    cursor:pointer;
+}
+.btn:focus{
+  outline: 2px solid var(--clr-text-dark);
+  outline-offset: 2px;
+}
+h2{
+    font-weight:100
+}
