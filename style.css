@@ -12,6 +12,7 @@
     --clr-text-dark: #2ab2af;           /* Main Heading Text */
     --clr-text-gray: #98a6bd;           /* Access Paragraph Body Text */
     --clr-text-white-opaque: rgba(255, 255, 255, 0.85); /* List Items Text */
+    --box-shadow-main:0 1.25rem 2.5rem rgba(0,0,0,0.1);
 }
 
 h1{
@@ -31,11 +32,13 @@ h2,.number,.per-month{
 .btn{
     background-color:var(--clr-accent-lime);
     color:var(--clr-neutral-white);
-    border-radius:9px;
-    padding:10px 50px;
+    border-radius:0.625rem;
+    padding:0.85rem 1rem;;
     border:none;
     outline:none;
-   width:80%;
+   width:100%;
+   box-shadow: 0 0.25rem 0.625rem rgba(0, 0, 0, 0.15);
+   overflow:hidden;
 }
  
 
@@ -47,26 +50,25 @@ h2,.number,.per-month{
     "subscription reason";
     border-radius:7px;
     overflow:hidden;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-    max-width:700px;
+    box-shadow: var(--box-shadow-main); 
+    max-width:43.75rem;
     width: 100%;
 }
 .heading{
     grid-area: heading;
     background-color:var(--clr-neutral-white);
-    padding:30px;
+    padding:2rem;
 }
 
 .subscription{
     grid-area:subscription;
-    padding:30px;
+    padding:2rem;
     background-color:var(--clr-primary-teal);
 
 }
 .reason{
     grid-area:reason;
-    padding:40px;
-    line-height:20px;
+    padding:2rem;
     background-color:var(--clr-primary-light-teal);
     color:var(--clr-neutral-white);
     
@@ -74,7 +76,7 @@ h2,.number,.per-month{
 }
 body{
     margin:0 ;
-    padding:20px;
+    padding:1.25rem;
     min-height:100vh;
     display:flex;
     align-items:center;
@@ -90,8 +92,9 @@ li{
     color:var(--clr-text-white-opaque);
     list-style:none ;
     text-align:left;
-    line-height: 25px;
-    font-size: 0.88rem;opacity: 0.85;
+    line-height: 1.5625rem;
+    font-size: 0.88rem;
+    opacity: 0.85;
     
 }
 .why{
@@ -101,18 +104,23 @@ li{
 .subscription p, .reason p{
   color: var(--clr-neutral-white);
 }
-@media (max-width:600px){
+@media (max-width:37.5rem){
     .grid-component{
         display:grid;
         grid-template-columns:1fr;
         grid-template-areas:"heading"
         "subscription"
         "reason";
-        white-space:no-wrap;
+        
     }
     body{
         margin:0;
-        padding:30px;
+        padding:1.25rem;
+    }
+    .btn{
+        padding:0.75rem 8rem;
+        font-size:0.9rem;
+        width:auto;
     }
 }
 .btn:hover{
@@ -120,8 +128,8 @@ li{
     cursor:pointer;
 }
 .btn:focus{
-  outline: 2px solid var(--clr-text-dark);
-  outline-offset: 2px;
+  outline: 0.125rem solid var(--clr-text-dark);
+  outline-offset: 0.125rem;
 }
 h2{
     font-weight:100
