@@ -17,7 +17,7 @@ This is a solution to the [Single Price Grid Component challenge on Frontend Men
 
 ### Screenshot
 
-![Single Price Grid Component Screenshot](./screenshot.png)
+![Single Price Grid Component Screenshot](./Single_price_grid.png)
 
 ### Links
 
